@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/nav_Song"
+        android:icon="@drawable/songbm"
+
+        android:title="Bài Hát" />
+    <item
+        android:id="@+id/nav_learn"
+        android:icon="@drawable/learn"
+        android:title="Khoá Học" />
+    <item
+        android:id="@+id/nav_mySong"
+        android:icon="@drawable/list"
+        android:title="Playlist của tôi" />
+    <item
+        android:id="@+id/nav_favouriteSong"
+        android:icon="@drawable/favorite"
+        android:title="Yêu thích" />
+    <item
+        android:id="@+id/nav_find"
+        android:icon="@drawable/search"
+        android:title="Tìm theo hợp âm" />
+    <item
+        android:id="@+id/nav_searchChords"
+        android:icon="@drawable/chord"
+        android:title="Tra cứu hợp âm" />
+    <item
+        android:id="@+id/nav_setting"
+        android:icon="@drawable/settings"
+        android:title="Thiết lập" />
+</menu>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="bluelight">#6096CC</color>
+    <color name="red">#C62828</color>
+    <color name="yellow">#EBBD72</color>
+    <color name="tabtext">#D7D6D6</color>
+    <color name="toolbarLyric">#CCBA60</color>
+    <color name="bg_capotone">#DBE7F4</color>
+</resources>
